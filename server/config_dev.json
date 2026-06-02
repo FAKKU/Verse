@@ -1,0 +1,13 @@
+{
+    "port": 8001,
+    "debug_level": "info",
+    "nb_players_per_world": 1,
+    "nb_worlds": 1,
+    "map_filepath": "./server/maps/world_server.json",
+    "metrics_enabled": false,
+    "use_one_port": true,
+    "game_servers": [{"server": "localhost", "name": "localhost"}],
+    "server_name": "localhost",
+    "production": "local",
+    "database": "local"
+}
