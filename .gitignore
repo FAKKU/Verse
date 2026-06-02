@@ -11,3 +11,4 @@ browserquest.conf
 *.sublime-project
 *.sublime-workspace
 /.vagrant
+server/local-data.json

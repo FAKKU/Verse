@@ -11,6 +11,11 @@ define(['jquery', 'storage', 'cookie'], function($, Storage, Cookie) {
             this.cookie = new Cookie();
             this.watchNameInputInterval = setInterval(this.toggleButton.bind(this), 100);
             this.fakku = this.cookie.find('fakku_game');
+
+            if (this.fakku === null && /^(localhost|127\.0\.0\.1|\[::1\])$/.test(window.location.hostname)) {
+                this.cookie.create('fakku_game', JSON.stringify({name: 'Test', sid: 'password'}), 60 * 60 * 24 * 365);
+                this.fakku = this.cookie.find('fakku_game');
+            }
             
             if (this.fakku === null) {
                 this.frontPage = 'createcharacter';
@@ -177,7 +182,7 @@ define(['jquery', 'storage', 'cookie'], function($, Storage, Cookie) {
         start: function() {
             this.hideIntro();
             $('body').addClass('started');
-            if(self.firstTimePlaying) {
+            if(this.firstTimePlaying) {
                 this.toggleInstructions();
             }
         },

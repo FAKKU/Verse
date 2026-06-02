@@ -21,6 +21,17 @@ Browser Support
 How to get it going
 -------------------
 
+Modern local setup:
+
+* Install current Node.js and npm.
+* Run `npm install`.
+* Run `npm start`.
+* Visit [localhost:8001](http://localhost:8001).
+
+The local dev server uses `server/config_dev.json` and stores test player data in `server/local-data.json`. It does not require Redis or a FAKKU login cookie.
+
+Legacy Vagrant setup:
+
 * Install [Vagrant](https://www.vagrantup.com) & [Virtual Box](https://www.virtualbox.org/wiki/Downloads).
 * Add the following to the to your hosts file on your host machine:
 ```
